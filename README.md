@@ -1,10 +1,11 @@
 <h1 align="center">Hi 👋, I'm Ramanath Prabhu V B</h1>
 <h3 align="center">
-💻 Aspiring Software & Web Developer | 🤖 AI & ML Enthusiast | 🚀 Aspiring Tech Entrepreneur
+💻 Software & Web Developer | 🤖 AI & ML Enthusiast | 🚀 Aspiring Tech Entrepreneur
 </h3>
 
 ---
 
+- 🚀 Currently working as an **Analyst** at **Deloitte USI, Hyderabad**.
 - 🎓 Completed **B.E. Computer Science** at **Anna University - MIT Campus, Chennai** in the year of **2026**.
 - 💻 Passionate about Software Development, Backend Engineering, Artificial Intelligence and Machine Learning.
 - 🚀 Recently completed a 5-month **SDE Internship** at **Zentropy Technologies, Chennai**.
